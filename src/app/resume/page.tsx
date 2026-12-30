@@ -8,10 +8,10 @@ import { portfolio } from "@/data/portfolio";
 export const metadata: Metadata = {
   title: "Resume",
   description:
-    "Full CV for Esraa Amaireh, Full Stack Developer specializing in Laravel, React, Next.js, Kotlin, Spring Boot, Node.js, databases, and API integrations.",
+    "CV for Esraa Amaireh, PHP and Laravel developer with full stack, API integration, and website QA experience.",
   openGraph: {
     title: "Resume | Esraa Amaireh",
-    description: "Full CV for Esraa Amaireh, Full Stack Developer.",
+    description: "PHP and Laravel development, full stack experience, REST APIs, and website QA.",
   },
 };
 
@@ -88,8 +88,7 @@ export default function ResumePage() {
                 {portfolio.person.title}
               </p>
               <p className="mt-6 max-w-3xl text-lg leading-8 text-[#C7C7D9]">
-                Building elegant web experiences, reliable backend systems, CMS platforms, REST APIs,
-                and database-driven products with a practical full stack mindset.
+                Building and maintaining web applications, integrating REST APIs, and testing responsive user experiences.
               </p>
 
               <div id="contact" className="mt-8 flex min-w-0 flex-col gap-3 text-sm sm:flex-row sm:flex-wrap">

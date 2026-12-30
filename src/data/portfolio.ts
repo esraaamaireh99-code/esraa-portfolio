@@ -1,10 +1,11 @@
-import type { Action, Experience, NavigationItem, Project, SkillGroup } from "./types";
+import type { Action, Experience, NavigationItem, Project, Service, SkillGroup } from "./types";
 
 const resumeDownloadUrl = "/Esraa_Amaireh_CV.pdf";
 
 const navigation: NavigationItem[] = [
   { label: "About", href: "/#about" },
   { label: "Experience", href: "/#experience" },
+  { label: "Services", href: "/#services" },
   { label: "Skills", href: "/#skills" },
   { label: "Projects", href: "/#projects" },
   { label: "Contact", href: "/#contact" },
@@ -76,23 +77,33 @@ const projects: Project[] = [
     slug: "cms-driven-web-platforms",
     title: "CMS-Driven Web Platforms",
     category: "Laravel / Next.js",
-    summary:
+    overview:
       "Dynamic websites and admin dashboards with managed content, API integrations, database relationships, and SEO-friendly delivery.",
+    responsibilities: [
+      "Developed CMS-backed website and admin features with Laravel and PHP.",
+      "Implemented models, migrations, seeders, validation, middleware, and API connections.",
+      "Integrated reusable frontend sections with CMS content using React and Next.js.",
+    ],
     stack: ["PHP", "Laravel", "Next.js", "React", "MySQL", "REST APIs"],
-    highlights: [
-      "Built editable content structures for client websites and internal admin workflows.",
-      "Implemented Laravel routing, middleware, validation, migrations, seeders, and Eloquent models.",
-      "Delivered frontend integration patterns for CMS-backed pages and reusable content sections.",
+    keyFeatures: [
+      "Editable content structures and admin workflows.",
+      "Database relationships and validated application routes.",
+      "Reusable CMS-backed frontend sections and API integrations.",
     ],
   },
   {
     slug: "payment-and-service-integrations",
     title: "Payment and Service Integrations",
     category: "Backend Systems",
-    summary:
+    overview:
       "Production API integrations for payments, telecom services, health platforms, and business messaging workflows.",
+    responsibilities: [
+      "Built and maintained backend services and REST API integrations.",
+      "Implemented asynchronous processing and supported database design and optimization.",
+      "Contributed to architecture, code reviews, deployment, and maintenance.",
+    ],
     stack: ["Kotlin", "Spring Boot", "Vert.x", "PostgreSQL", "Redis", "WhatsApp Business API"],
-    highlights: [
+    keyFeatures: [
       "Integrated Mastercard, eFawateercom, Umniah, Whoop API, Fitbit API, and WhatsApp Business API.",
       "Developed RESTful services and asynchronous processing flows for reliable backend operations.",
       "Worked with database optimization and service maintenance across multiple storage engines.",
@@ -102,10 +113,15 @@ const projects: Project[] = [
     slug: "cross-platform-mobile-applications",
     title: "Cross-Platform Mobile Applications",
     category: "Mobile Development",
-    summary:
+    overview:
       "Mobile app features across Flutter and native Android Kotlin connected to scalable backend services and third-party APIs.",
+    responsibilities: [
+      "Developed mobile application features across Flutter and native Android Kotlin.",
+      "Connected applications to REST APIs and backend services.",
+      "Collaborated on testing, architecture, deployment, and maintenance.",
+    ],
     stack: ["Flutter", "Android Kotlin", "REST APIs", "Spring Boot", "Postman"],
-    highlights: [
+    keyFeatures: [
       "Developed mobile interfaces and service integrations for full-stack product features.",
       "Connected apps to REST APIs and backend systems with practical testing workflows.",
       "Collaborated across architecture, deployment, maintenance, and code review activities.",
@@ -113,12 +129,47 @@ const projects: Project[] = [
   },
 ];
 
+const services: Service[] = [
+  {
+    name: "PHP Website Development",
+    description: "Build and extend maintainable PHP websites around your business needs.",
+    technologies: ["PHP", "MySQL", "REST APIs"],
+  },
+  {
+    name: "Drupal Development & Maintenance",
+    description: "Implement Drupal site updates, content features, maintenance, and issue fixes.",
+    technologies: ["Drupal", "PHP", "HTML", "CSS"],
+  },
+  {
+    name: "Laravel Development",
+    description: "Create or improve Laravel applications, admin features, and backend APIs.",
+    technologies: ["Laravel", "PHP", "Eloquent", "MySQL"],
+  },
+  {
+    name: "Website Bug Fixes",
+    description: "Investigate website issues and deliver focused fixes across the stack.",
+    technologies: ["PHP", "Laravel", "JavaScript", "Browser DevTools"],
+  },
+  {
+    name: "Website QA & Testing",
+    description: "Check user journeys, responsive behavior, and interface details; document defects clearly.",
+    technologies: ["Functional Testing", "UI/UX Testing", "Selenium", "Postman"],
+  },
+  {
+    name: "Responsive Website Implementation",
+    description: "Build responsive pages that work across common screen sizes and devices.",
+    technologies: ["HTML", "CSS", "React", "Next.js", "Tailwind CSS"],
+  },
+];
+
 export const portfolio = {
   person: {
     name: "Esraa Amaireh",
-    title: "Full Stack Developer",
+    title: "PHP & Drupal Developer | Full-Stack Developer | Website QA",
     specialties: [
-      "PHP / Laravel",
+      "PHP",
+      "Drupal",
+      "Laravel",
       "React",
       "Next.js",
       "Kotlin",
@@ -129,13 +180,11 @@ export const portfolio = {
     ],
   },
   contact: {
-    phone: "0792012800",
     email: "esraa.amaireh99@gmail.com",
     linkedin: "https://www.linkedin.com/in/esraa-amaireh-a2835823b",
     github: "https://github.com/esraa-amaireh",
   },
   contactItems: [
-    { label: "Phone", value: "0792012800", href: "tel:0792012800" },
     { label: "Email", value: "esraa.amaireh99@gmail.com", href: "mailto:esraa.amaireh99@gmail.com" },
     { label: "LinkedIn", value: "Esraa Amaireh", href: "https://www.linkedin.com/in/esraa-amaireh-a2835823b", external: true },
   ],
@@ -146,14 +195,13 @@ export const portfolio = {
   ],
   navigation,
   hero: {
-    headline:
-      "Full Stack Developer building scalable web applications, CMS platforms, and reliable backend systems.",
+    headline: "PHP & Drupal Developer | Full-Stack Developer | Website QA",
     subheadline:
-      "I develop responsive frontend interfaces, robust backend services, CMS-driven websites, REST APIs, database architectures, and third-party integrations with a strong focus on clean code, performance, and maintainability.",
+      "I help clients build and maintain PHP, Drupal, and Laravel websites, fix bugs, improve responsive layouts, test functional and UI/UX flows, and integrate REST APIs.",
     actions: heroActions,
   },
   about:
-    "I am a detail-oriented Full Stack Developer with 2+ years of experience building end-to-end web and mobile applications. I have strong experience in React, Next.js, Tailwind CSS, Kotlin, Spring Boot, Node.js, Vert.x, database design, API integrations, and scalable backend systems. Recently, I expanded my expertise into PHP and Laravel, working on CMS-driven platforms, dynamic websites, REST APIs, and admin dashboards.",
+    "I am a detail-oriented Full Stack Developer with 2+ years of professional experience building web and mobile applications, supported by earlier QA internship experience. My work includes PHP and Laravel development, responsive interfaces, backend services, REST API integrations, and hands-on testing. I also bring experience with React, Next.js, Kotlin, Spring Boot, Vert.x, and database design.",
   stats: [
     { label: "Experience", value: "2+ years" },
     { label: "Focus", value: "Full stack" },
@@ -161,6 +209,7 @@ export const portfolio = {
     { label: "Delivery", value: "Web + mobile" },
   ],
   experience,
+  services,
   skills,
   projects,
   education: {

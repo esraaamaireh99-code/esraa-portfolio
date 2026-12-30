@@ -6,15 +6,18 @@ const siteUrl = "https://esraa-amaireh.dev";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Esraa Amaireh | Full Stack Developer",
+    default: "Esraa Amaireh | PHP & Drupal Developer",
     template: "%s | Esraa Amaireh",
   },
   description:
-    "Full Stack Developer building scalable web applications, CMS platforms, REST APIs, database architectures, and reliable backend systems.",
+    "PHP, Drupal, and Laravel development, website bug fixes, responsive implementation, REST API integrations, and functional and UI/UX testing by Esraa Amaireh.",
   keywords: [
     "Esraa Amaireh",
     "Full Stack Developer",
+    "PHP Developer",
+    "Drupal Developer",
     "Laravel Developer",
+    "Website QA",
     "Next.js Developer",
     "React Developer",
     "Kotlin Developer",
@@ -30,16 +33,18 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Esraa Amaireh | Full Stack Developer",
+    title: "Esraa Amaireh | PHP & Drupal Developer",
     description:
-      "Professional portfolio and CV for Esraa Amaireh, Full Stack Developer.",
+      "PHP, Drupal, Laravel development, website fixes, responsive implementation, and website QA by Esraa Amaireh.",
     siteName: "Esraa Amaireh Portfolio",
+    images: [{ url: "/logo/esraa-logo.png", alt: "Esraa Amaireh portfolio" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Esraa Amaireh | Full Stack Developer",
+    title: "Esraa Amaireh | PHP & Drupal Developer",
     description:
-      "Full Stack Developer specializing in Laravel, React, Next.js, Kotlin, Spring Boot, Node.js, database design, and API integrations.",
+      "PHP, Drupal, and Laravel development, website fixes, responsive implementation, and functional and UI/UX testing.",
+    images: ["/logo/esraa-logo.png"],
   },
   alternates: {
     canonical: siteUrl,

@@ -28,7 +28,7 @@ export function HeroSection() {
         <MotionReveal>
           <div className="min-w-0 max-w-[760px] text-center lg:text-left">
             <p className="inline-flex max-w-full whitespace-normal rounded-full border border-[#A78BFA]/25 bg-white/[0.08] px-4 py-2 text-xs font-bold uppercase tracking-[0.18em] text-[#C4B5FD] shadow-lg shadow-purple-950/30 backdrop-blur sm:tracking-[0.24em]">
-              Full Stack Developer
+              PHP &amp; Drupal Developer | Website QA
             </p>
             <h1 className="mt-7 break-words text-4xl font-semibold leading-[1.02] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl xl:text-[5rem]">
               <span className="block bg-gradient-to-r from-[#C4B5FD] via-[#A78BFA] to-[#8B5CF6] bg-clip-text text-transparent">
@@ -37,15 +37,13 @@ export function HeroSection() {
               <span className="mt-2 block text-white">Esraa Amaireh</span>
             </h1>
             <p className="mt-7 max-w-[760px] text-base font-semibold leading-7 text-[#EDE9FE] sm:text-[1.18rem] sm:leading-8 lg:text-[1.35rem] lg:leading-9">
-              Full Stack Developer specializing in PHP / Laravel, React, Next.js,
-              backend systems, CMS platforms, and API integrations.
+              PHP &amp; Drupal Developer | Full-Stack Developer | Website QA
             </p>
             <p className="mt-5 max-w-[680px] text-base leading-8 text-[#C7C7D9] sm:text-lg">
-              I build clean, scalable, and maintainable digital experiences across
-              frontend, backend, databases, and third-party integrations.
+              I build and maintain PHP, Drupal, and Laravel websites, fix bugs, improve responsive layouts, test functional and UI/UX flows, and integrate REST APIs.
             </p>
             <p className="typing-tagline mt-6 max-w-[680px] overflow-hidden whitespace-nowrap border-r border-[#A78BFA] text-sm font-medium text-[#A78BFA] sm:text-base">
-              Driven by clean code, scalable architecture, and continuous learning.
+              Practical development and quality checks, from fixes to new features.
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-3 lg:justify-start">
@@ -117,10 +115,10 @@ export function HeroSection() {
                   <span className="text-[#C4B5FD]">=</span> {"{"}
                 </p>
                 <p className="pl-5">
-                  role: <span className="text-[#C4B5FD]">&quot;Full Stack Developer&quot;</span>,
+                  role: <span className="text-[#C4B5FD]">&quot;PHP &amp; Drupal Developer&quot;</span>,
                 </p>
                 <p className="pl-5">
-                  focus: <span className="text-[#C4B5FD]">&quot;Laravel, React, Next.js&quot;</span>,
+                  focus: <span className="text-[#C4B5FD]">&quot;Laravel, QA, REST APIs&quot;</span>,
                 </p>
                 <p className="pl-5">
                   mindset: <span className="text-[#C4B5FD]">&quot;clean, scalable, reliable&quot;</span>

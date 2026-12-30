@@ -25,7 +25,14 @@ export type Project = {
   slug: string;
   title: string;
   category: string;
-  summary: string;
+  overview: string;
+  responsibilities: string[];
   stack: string[];
-  highlights: string[];
+  keyFeatures: string[];
+};
+
+export type Service = {
+  name: string;
+  description: string;
+  technologies: string[];
 };
